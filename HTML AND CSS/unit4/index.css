@@ -53,7 +53,7 @@
 } 
 
 /* Label style */
-.container label {
+.container h2 {
   display: block;
   text-align: center;
   padding: 10px;
